@@ -1,2 +1,7 @@
-# Gently
-Gently instantly sharpens your writing for emails, chats, and web forms. Just type, click the Gently button, and choose a tone—clear, professional, or friendly. It also translates messages quickly. The free version offers daily rewrites; Pro unlocks unlimited use and more tones. Gently only activates when clicked and never auto-changes your page.
+Download the ZIP and unzip it to a folder.
+Open Chrome and go to chrome://extensions
+Enable Developer mode (top-right).
+Click Load unpacked and select the unzipped folder.
+Go to any site with a text box, type, then click the Gently button next to the field.
+
+
